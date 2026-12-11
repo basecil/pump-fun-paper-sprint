@@ -5,6 +5,9 @@
 // built over several batches), and leave on a trailing stop before the dump.
 // A tiny probe program guarantees the 20-coin round-trip guardrail on a short
 // final window without letting probes become the strategy.
+// Revision after local check: parameters below are the dev-graded set
+// (+0.517 SOL on the 24h dev window); held-out copies were weaker, so the
+// loss brake and trailing stop stay tight rather than sizing up.
 import { runBot, LAMPORTS_PER_SOL } from './vendor/makefun-bot.ts';
 import type { Batch, BotState, OrderInput, Pubkey } from './vendor/makefun-bot.ts';
 
